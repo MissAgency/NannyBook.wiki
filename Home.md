@@ -10,6 +10,7 @@
 
 `git clone https://github.com/MissAgency/NannyBook.git`
 
-`cd MissAgency`
-make  composer create-project symfony/framework-standard-edition
+`cd NannyBook`
+
+`make  composer create-project symfony/framework-standard-edition`
 
